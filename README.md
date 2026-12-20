@@ -1,6 +1,14 @@
-# Theseus • THVPLAY
+# Theseus • TI-84 Calculator Video Player
 
 A native THV1 player for the monochrome TI-84 Plus. The included THVPLAY.8xp embeds the ten frames in demo.thv (your Rickspin XOR file). The build sets loop bit 0 in the embedded copy. Your original file stays unchanged. At the requested 10 fps this clip repeats every second. The jump at the seam comes from extracting only ten of the GIF's fifteen frames.
+
+## Encoding content
+To encode the content you want to play on the calculator use the following syntax: 
+```
+python encoder.py samples\rickspin.gif
+```
+A sample GIF is included but you can use your own. Not all GIFs will fit, the TI-84 has limited RAM so try and pick somewhat small files. 
+
 
 ## First run
 
