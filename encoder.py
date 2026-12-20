@@ -239,8 +239,11 @@ def pack_frame(frame: bytes, encoding_id: int = 0, duration_ticks: int = 10):
     return packet
 
 def main():
-    file_in = "samples/rickspin.gif"  
-    # file_in = sys.argv[1]
+    # TODO: check args and show a help screen if missing essential arguments
+    file_in = sys.argv[1]
+
+    # TODO: parse encoding types
+
 
     encoding_format = "xor+rle" #"raw" or "rle" or "xor+rle"
 
